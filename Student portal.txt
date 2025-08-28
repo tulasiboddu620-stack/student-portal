@@ -1,0 +1,7 @@
+Student Name: B.Tulasi
+Birth Date: 04/04/2005
+Gender : Female
+College: Aditya
+Course : BCA DS
+Suc no: 2344210031
+Roll no: 26
